@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and credentials
+.env
+.venv/
+venv/
+
+# Generated artifacts
+data/*.csv
+models/*.joblib
+models/*.pkl
+wandb/
+
+# IDE
+.vscode/

@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+yfinance
+ta
+joblib
+wandb
+jupyter
+ipykernel
