@@ -270,15 +270,4 @@ Execute notebooks 01–08 in order using the project kernel. Review W&B configur
 - Evaluate regime-dependent models and richer point-in-time fundamental, news and sentiment features.
 - Preserve chronological validation and genuine out-of-sample evaluation in every extension.
 
-## 11. Research Reference
-
-Tahir Imran Abdul Aziz (2026). *Blending Ensemble Learning for Short-Term Momentum Prediction in a Small-Cap Equity*. CQF final project, January 2026 cohort, August 18, 2026.
-
-
-### Appendix — Detailed blending architecture
-
-![Detailed blending model architecture (Appendix D).](figures/report/d_blending_architecture.png)
-
-*Detailed blending model architecture (Appendix D). Source: original CQF report, p. 34.*
-
 This repository is for research and educational purposes, not investment advice.
